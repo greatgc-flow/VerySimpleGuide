@@ -26,3 +26,7 @@ pull request, merge only after the required validation check passes, squash
 merge, then delete the branch. Do not force-push or delete `main`. Hosting
 settings that enforce this are owner actions, not part of the guide's standard;
 any hosting platform may apply equivalent rules.
+
+## Design notes
+
+Triage and TDD-ready designs for open issues: [intake 2026-12-04](docs/design/intake-2026-12-04.md).
